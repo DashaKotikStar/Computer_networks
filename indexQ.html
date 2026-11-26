@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>300 вопросов для самопроверки: Компьютерные сети (с ответами) — gadget59.ru</title>
+<meta name="keywords" content="компьютерные сети, вопросы к зачету, самопроверка, экзамен, СПО, 09.02.07, информационные системы, OSI, TCP/IP, IP-адресация, маршрутизация, Wi-Fi, Ethernet">
+<meta name="description" content="Полный список из 150 вопросов с ответами для самостоятельной подготовки студентов СПО к зачету по дисциплине «ОП.11 Компьютерные сети».">
+<link rel="canonical" href="https://gadget59.ru/seti-questions-study.html">
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background-color: #ffffff;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+h1 {
+    color: #2c3e50;
+    font-size: 2em;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+}
+h2 {
+    color: #34495e;
+    font-size: 1.5em;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    border-left: 4px solid #3498db;
+    padding-left: 15px;
+    background-color: #f0f8ff;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 0 6px 6px 0;
+}
+.intro-box {
+    background-color: #eaf4fb;
+    border-left: 5px solid #3498db;
+    padding: 18px 22px;
+    margin: 25px 0;
+    border-radius: 4px;
+    font-size: 1.05em;
+}
+ol.questions {
+    counter-reset: question;
+    padding-left: 0;
+    list-style: none;
+}
+ol.questions > li {
+    counter-increment: question;
+    padding: 12px 15px 12px 50px;
+    margin-bottom: 10px;
+    background-color: #fafbfc;
+    border: 1px solid #e9ecef;
+    border-radius: 5px;
+    position: relative;
+}
+ol.questions > li::before {
+    content: counter(question) ".";
+    position: absolute;
+    left: 15px;
+    top: 12px;
+    font-weight: bold;
+    color: #3498db;
+    min-width: 30px;
+}
+/* Новые стили для блоков с ответами */
+.answer-block {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #d0d7de;
+    font-size: 0.95em;
+}
+.answer-label {
+    color: #2980b9;
+    font-weight: 600; /* Полу жирный */
+}
+.answer-text {
+    color: #444;
+}
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    background-color: #f8f9fa;
+    border-top: 3px solid #3498db;
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+}
+footer p { margin-bottom: 10px; }
+a { color: #3498db; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topic-nav {
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin: 20px 0;
+    border: 1px solid #e9ecef;
+}
+.topic-nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 8px;
+}
+.topic-nav a { color: #2980b9; font-weight: 500; }
+</style>
+</head>
+<body>
+
+<h1>Вопросы для самопроверки по дисциплине «Компьютерные сети» (с ответами)</h1>
+<div class="intro-box">
+<p><strong>🎯 Назначение:</strong> данный список из 150 вопросов с краткими и точными ответами предназначен для самостоятельной подготовки студентов СПО (специальность 09.02.07) к финальному зачету по дисциплине «ОП.11 Компьютерные сети».</p>
+<p><strong>📚 Как работать:</strong> прочитайте вопрос, попытайтесь сформулировать ответ самостоятельно, а затем сверьтесь с предложенным вариантом, основанным на конспектах лекций курса.</p>
+</div>
+
+<div class="topic-nav">
+<strong>📑 Быстрый переход по темам:</strong>
+<ul>
+<li><a href="#t1">1. Физические среды передачи данных</a></li>
+<li><a href="#t2">2. Сетевое оборудование</a></li>
+<li><a href="#t3">3. Модели OSI и TCP/IP</a></li>
+<li><a href="#t4">4. Адресация (IP, MAC, DNS)</a></li>
+<li><a href="#t5">5. Протоколы прикладного и транспортного уровня</a></li>
+<li><a href="#t6">6. Диагностика сетей</a></li>
+<li><a href="#t7">7. Беспроводные сети (Wi-Fi, Bluetooth)</a></li>
+<li><a href="#t8">8. Глобальные сети (WAN) и маршрутизация</a></li>
+<li><a href="#t9">9. Сетевая безопасность</a></li>
+<li><a href="#t10">10. Документирование сети</a></li>
+</ul>
+</div>
+
+<h2 id="t1">1. Физические среды передачи данных</h2>
+<ol class="questions">
+<li>Какова основная физическая причина скручивания проводников в парах кабеля «витая пара»?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Скручивание компенсирует электромагнитные помехи и перекрёстные наводки от внешних источников и соседних пар.</span></div>
+</li>
+<li>Какое максимальное расстояние допускается для сегмента сети на основе медной витой пары категории 5e без использования повторителей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Максимальное расстояние составляет 100 метров.</span></div>
+</li>
+<li>В чём заключается главное преимущество одномодового оптоволоконного кабеля перед многомодовым?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Одномодовое оптоволокно имеет меньший диаметр сердцевины, что позволяет передавать сигнал на гораздо большие расстояния (до 100 км и более) без затухания.</span></div>
+</li>
+<li>Какой тип экранирования витой пары (UTP, FTP, STP, S/FTP) обеспечивает максимальную защиту от электромагнитных помех?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">S/FTP (общий экран из оплётки + фольгированное экранирование каждой отдельной пары).</span></div>
+</li>
+<li>Для чего используется технология Auto-MDI/MDIX в современных сетевых устройствах?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Она автоматически определяет тип подключения (прямой или кроссоверный) и программно меняет распиновку, устраняя необходимость в специальных кроссоверных кабелях.</span></div>
+</li>
+<li>Какой коннектор используется для подключения оптоволоконного кабеля в стандарте LC?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Малогабаритный коннектор LC с защёлкой, похожей на RJ-45.</span></div>
+</li>
+<li>Что такое патч-корд в структурированной кабельной системе (СКС)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Короткий соединительный кабель с коннекторами на концах для коммутации оборудования в стойках или подключения устройств к розеткам.</span></div>
+</li>
+<li>Какая категория витой пары поддерживает скорость до 10 Гбит/с на расстоянии до 100 метров?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Категория 6a (Cat 6a).</span></div>
+</li>
+<li>Для чего используется стриппер при монтаже сетевого кабеля?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Для аккуратного снятия внешней изоляции кабеля без повреждения изоляции внутренних жил.</span></div>
+</li>
+<li>Что такое сертификация кабельной системы после монтажа и зачем она нужна?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Профессиональное тестирование специализированным прибором для подтверждения соответствия стандартам (скорость, затухание), гарантирующее надёжность сети.</span></div>
+</li>
+<li>Какой стандарт обжима витой пары (T568A или T568B) используется для создания прямого кабеля?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Любой из них, главное, чтобы он был одинаковым на обоих концах кабеля (в РФ и Европе чаще используется T568B).</span></div>
+</li>
+<li>Для чего используется технология PoE (Power over Ethernet) в сетевой инфраструктуре?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Для передачи электрического питания вместе с данными по одному кабелю витой пары (для камер, точек доступа, IP-телефонов).</span></div>
+</li>
+<li>Какой тип оптоволоконного кабеля используется для передачи данных на расстояния до 100 километров?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Одномодовое оптоволокно (SM).</span></div>
+</li>
+<li>Что такое структурированная кабельная система (СКС) в здании?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Универсальная, стандартизированная система кабелей, розеток и патч-панелей, объединяющая все информационные сети здания в единую инфраструктуру.</span></div>
+</li>
+<li>Почему коаксиальный кабель перестал использоваться в современных локальных сетях?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Он уступил витой паре из-за более высокой стоимости, сложности монтажа, меньших скоростей и использования устаревшей топологии «шина» с коллизиями.</span></div>
+</li>
+</ol>
+
+<h2 id="t2">2. Сетевое оборудование</h2>
+<ol class="questions" start="16">
+<li>В чём заключается ключевое архитектурное отличие коммутатора (switch) от концентратора (hub)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Коммутатор анализирует MAC-адреса и отправляет кадр только в нужный порт, а концентратор рассылает данные во все порты, создавая коллизии.</span></div>
+</li>
+<li>Какую основную функцию выполняет маршрутизатор (router) в компьютерной сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Соединяет разные сети (например, LAN и WAN) и пересылает пакеты между ними на основе IP-адресов и таблицы маршрутизации.</span></div>
+</li>
+<li>Что такое VLAN (Virtual Local Area Network) и какую практическую проблему она решает?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Виртуальная локальная сеть, которая логически разделяет один физический коммутатор на несколько изолированных сетей, повышая безопасность и снижая широковещательный трафик.</span></div>
+</li>
+<li>Что такое транковый порт (Trunk Port) в контексте виртуальных сетей VLAN?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Порт коммутатора, настроенный на передачу трафика нескольких VLAN одновременно с использованием тегирования.</span></div>
+</li>
+<li>Какую функцию выполняет протокол STP (Spanning Tree Protocol) в сетях с коммутаторами?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Предотвращает образование петель в сети, блокируя избыточные пути, что защищает от широковещательных штормов.</span></div>
+</li>
+<li>Что такое агрегация каналов (Link Aggregation) в сетевой инфраструктуре?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Объединение нескольких физических портов в один логический канал для увеличения пропускной способности и обеспечения отказоустойчивости.</span></div>
+</li>
+<li>Для чего используется протокол 802.1Q в виртуальных сетях VLAN?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Для тегирования (маркировки) кадров Ethernet, чтобы указать, к какому VLAN они принадлежат, при передаче через транковые порты.</span></div>
+</li>
+<li>Что такое стек коммутаторов (Switch Stack) и зачем он применяется?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Объединение нескольких коммутаторов в одно логическое устройство для упрощения управления, увеличения числа портов и повышения отказоустойчивости.</span></div>
+</li>
+<li>Для чего используется протокол RSTP (Rapid Spanning Tree Protocol)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Это улучшенная версия STP, обеспечивающая гораздо более быстрое восстановление топологии сети после изменений или сбоев.</span></div>
+</li>
+<li>Что такое зеркалирование портов (Port Mirroring) на управляемом коммутаторе?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Функция копирования трафика с одного или нескольких портов на другой порт для его анализа (например, с помощью Wireshark или Sniffnet).</span></div>
+</li>
+<li>Для чего используется протокол SNMP в управлении сетевыми устройствами?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Для сбора информации о состоянии сетевых устройств, мониторинга трафика и удалённого управления ими.</span></div>
+</li>
+<li>В чём разница между управляемым и неуправляемым коммутатором?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Управляемый коммутатор позволяет настраивать VLAN, STP, зеркалирование и другие функции, а неуправляемый работает «из коробки» без возможности настройки.</span></div>
+</li>
+<li>Что такое доступ к коммутатору через консольный порт?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Прямое физическое подключение к коммутатору для первоначальной настройки или восстановления доступа, когда сетевой доступ невозможен.</span></div>
+</li>
+<li>Что такое домен коллизий и домен широковещательной рассылки?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Домен коллизий — область возможных столкновений пакетов (1 порт коммутатора = 1 домен). Широковещательный домен — область распространения broadcast-кадра (1 VLAN = 1 домен).</span></div>
+</li>
+<li>Как коммутатор решает, в какой порт отправить входящий кадр данных?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Сверяет MAC-адрес получателя в кадре со своей MAC-таблицей и отправляет кадр только в соответствующий порт.</span></div>
+</li>
+</ol>
+
+<h2 id="t3">3. Модели OSI и TCP/IP</h2>
+<ol class="questions" start="31">
+<li>Какую основную функцию выполняет сетевой уровень (Network Layer) в эталонной модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Логическая адресация (IP) и маршрутизация пакетов между разными сетями.</span></div>
+</li>
+<li>Что понимается под термином «инкапсуляция» в контексте передачи данных по компьютерной сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Процесс добавления заголовков (и иногда трейлеров) к данным на каждом уровне модели при передаче вниз по стеку.</span></div>
+</li>
+<li>На каком уровне эталонной модели OSI работает протокол HTTP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">На прикладном уровне (7-й уровень).</span></div>
+</li>
+<li>Какую основную функцию выполняет транспортный уровень в эталонной модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Обеспечение надёжной или ненадёжной доставки данных между приложениями (сегментация, контроль потока).</span></div>
+</li>
+<li>Какой уровень модели TCP/IP соответствует сетевому уровню эталонной модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Межсетевой уровень (Internet Layer).</span></div>
+</li>
+<li>Какую основную функцию выполняет уровень представления (Presentation) в модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Преобразование формата данных, шифрование и сжатие.</span></div>
+</li>
+<li>Какая единица данных (PDU) формируется на канальном уровне модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Кадр (frame).</span></div>
+</li>
+<li>Какая единица данных формируется на транспортном уровне модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Сегмент (для TCP) или дейтаграмма (для UDP).</span></div>
+</li>
+<li>Какой уровень модели TCP/IP объединяет в себе функции прикладного, представительского и сеансового уровней OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Прикладной уровень.</span></div>
+</li>
+<li>Что происходит с данными на принимающей стороне при прохождении через уровни сетевой модели (декапсуляция)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Происходит последовательное снятие заголовков при подъёме данных вверх по уровням модели до получения исходных данных приложением.</span></div>
+</li>
+<li>На каком уровне модели OSI работает протокол IP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">На сетевом уровне (3-й уровень).</span></div>
+</li>
+<li>На каком уровне модели OSI работает протокол TCP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">На транспортном уровне (4-й уровень).</span></div>
+</li>
+<li>Чем модель TCP/IP отличается от эталонной модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">OSI — это эталонная (теоретическая, 7 уровней) модель для обучения, а TCP/IP — практическая (реально используемая, 4 уровня), на которой работает Интернет.</span></div>
+</li>
+<li>Какие функции выполняет сеансовый уровень модели OSI?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Установление, управление и завершение сеансов связи между приложениями.</span></div>
+</li>
+<li>Почему модель OSI называют эталонной, а модель TCP/IP — практической?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">OSI создана как универсальная теоретическая база, а TCP/IP — это реальный стек протоколов, реализованный в оборудовании и ОС.</span></div>
+</li>
+</ol>
+
+<h2 id="t4">4. Адресация (IP, MAC, DNS)</h2>
+<ol class="questions" start="46">
+<li>Что произойдёт с сетевым интерфейсом Windows, если он не сможет получить ответ от DHCP-сервера?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Windows назначит себе автоматический частный IP-адрес из диапазона 169.254.x.x (механизм APIPA).</span></div>
+</li>
+<li>Какой IP-адрес используется для обращения компьютера к самому себе (loopback) в протоколе IPv4?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">127.0.0.1</span></div>
+</li>
+<li>Что означает запись маски подсети в формате CIDR, например, /24?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Первые 24 бита (3 октета) адреса отведены под сеть, а остальные 8 бит — под хосты (маска 255.255.255.0).</span></div>
+</li>
+<li>Какова структура и назначение MAC-адреса сетевого интерфейса?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">48-битный уникальный физический адрес, где первые 24 бита (OUI) идентифицируют производителя, а вторые 24 бита — уникальный номер устройства.</span></div>
+</li>
+<li>Какую задачу решает протокол ARP в локальной вычислительной сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Определение MAC-адреса устройства по известному IP-адресу в пределах локальной сети.</span></div>
+</li>
+<li>Для чего используется DNS-запись типа CNAME в системе доменных имён?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Создаёт псевдоним (алиас) для другого доменного имени (канонического имени).</span></div>
+</li>
+<li>Как записывается IPv4-адрес и каков диапазон значений его компонентов?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Четыре десятичных числа от 0 до 255, разделённых точками (каждое число представляет 1 байт).</span></div>
+</li>
+<li>Какой адрес является широковещательным (broadcast) для сети 192.168.1.0 с маской подсети /24?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">192.168.1.255</span></div>
+</li>
+<li>Какую функцию выполняют различные типы записей в системе доменных имён (DNS)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">A (IPv4-адрес), AAAA (IPv6-адрес), CNAME (алиас), MX (почтовый сервер), NS (серверы имён), TXT (текстовые данные).</span></div>
+</li>
+<li>Что означает IP-адрес, начинающийся с 169.254.x.x, в операционной системе Windows?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Устройство не смогло получить адрес от DHCP-сервера и использует автоматическую частную адресацию (APIPA).</span></div>
+</li>
+<li>Для чего используется DNS-запись типа MX в системе доменных имён?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Указывает на почтовый сервер, ответственный за приём электронной почты для данного домена.</span></div>
+</li>
+<li>Чем отличаются публичные (белые) и частные (серые) IP-адреса?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Публичные уникальны в Интернете и маршрутизируются, частные используются внутри локальных сетей и в глобальном Интернете не маршрутизируются.</span></div>
+</li>
+<li>Что такое NAT (Network Address Translation) и для чего он применяется?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Преобразование сетевых адресов, позволяющее устройствам с частными IP-адресами выходить в Интернет через один публичный IP-адрес.</span></div>
+</li>
+<li>Какие диапазоны IP-адресов зарезервированы для частных (локальных) сетей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">10.0.0.0–10.255.255.255, 172.16.0.0–172.31.255.255, 192.168.0.0–192.168.255.255.</span></div>
+</li>
+<li>Что такое маска подсети и как она используется для разделения IP-адреса на сетевую и хостовую части?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">32-битное число, которое разделяет IP-адрес на сетевую часть и часть хоста, определяя границы локальной сети.</span></div>
+</li>
+</ol>
+
+<h2 id="t5">5. Протоколы прикладного и транспортного уровня</h2>
+<ol class="questions" start="61">
+<li>Какой порт по умолчанию использует защищённый протокол HTTPS для передачи данных?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">443</span></div>
+</li>
+<li>В чём заключается ключевое различие между протоколами POP3 и IMAP при работе с электронной почтой?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">POP3 скачивает письма на устройство и удаляет их с сервера, а IMAP синхронизирует письма, оставляя их на сервере.</span></div>
+</li>
+<li>Какие порты по умолчанию использует протокол FTP для передачи данных и управления соединением?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Порт 21 для управления соединением, порт 20 для передачи данных (в активном режиме).</span></div>
+</li>
+<li>Для какой основной задачи предназначен протокол TFTP в компьютерных сетях?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Упрощённая передача файлов (например, загрузка прошивок или конфигураций на сетевые устройства) без аутентификации.</span></div>
+</li>
+<li>Каково основное назначение протокола SMTP в инфраструктуре электронной почты?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Отправка и пересылка электронной почты между почтовыми серверами.</span></div>
+</li>
+<li>Для каких задач преимущественно используется протокол SSH в сетевой инфраструктуре?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Безопасное (зашифрованное) удалённое управление сетевыми устройствами и серверами через командную строку.</span></div>
+</li>
+<li>Какой HTTP-метод используется для отправки данных на сервер с целью создания или обновления ресурса?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">POST (для создания) или PUT (для обновления).</span></div>
+</li>
+<li>Чем протокол SFTP принципиально отличается от классического протокола FTP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">SFTP работает поверх зашифрованного SSH-соединения, обеспечивая конфиденциальность данных, в отличие от открытого FTP.</span></div>
+</li>
+<li>Какой HTTP-метод используется для получения только заголовков ответа без тела?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">HEAD</span></div>
+</li>
+<li>Что означает код состояния HTTP 503, возвращаемый веб-сервером?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Service Unavailable (сервер временно недоступен, перегружен или находится на обслуживании).</span></div>
+</li>
+<li>Каково основное назначение протокола SNMP в инфраструктуре компьютерных сетей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Мониторинг и управление сетевыми устройствами (сбор статистики, оповещение о сбоях).</span></div>
+</li>
+<li>Какую основную задачу решает протокол ICMP в стеке TCP/IP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Диагностика сети и передача сообщений об ошибках (используется в утилитах ping и traceroute).</span></div>
+</li>
+<li>В чём заключается отличие протокола FTPS от классического FTP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">FTPS — это классический FTP, но с добавлением шифрования SSL/TLS.</span></div>
+</li>
+<li>Для какой задачи предназначен протокол syslog в сетевой инфраструктуре?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Централизованный сбор и хранение журналов событий (логов) с сетевых устройств и серверов.</span></div>
+</li>
+<li>В чём заключается ключевое различие между протоколами TCP и UDP?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">TCP гарантирует доставку, порядок пакетов и устанавливает соединение, а UDP отправляет данные без гарантий и установления соединения (быстрее, но ненадёжнее).</span></div>
+</li>
+</ol>
+
+<h2 id="t6">6. Диагностика сетей</h2>
+<ol class="questions" start="76">
+<li>Какую информацию показывает утилита traceroute (или tracert в Windows) при диагностике сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Список всех маршрутизаторов (прыжков) на пути к цели и время задержки до каждого из них.</span></div>
+</li>
+<li>Если ping до 8.8.8.8 проходит успешно, а до gadget59.ru выдаёт ошибку разрешения имени, в чём причина?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Проблема в разрешении имён (DNS), а не в физическом подключении или маршрутизации.</span></div>
+</li>
+<li>Что показывает параметр TTL (Time To Live) в выводе команды ping?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Количество оставшихся маршрутизаторов (прыжков), через которые может пройти пакет, прежде чем будет отброшен.</span></div>
+</li>
+<li>Почему в выводе команды traceroute вместо IP-адреса маршрутизатора могут отображаться звёздочки (* * *)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Маршрутизатор настроен не отвечать на ICMP-запросы или они блокируются межсетевым экраном.</span></div>
+</li>
+<li>Какое преимущество имеет программа Sniffnet по сравнению с Wireshark для начинающих специалистов?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Более простой и понятный интерфейс для базового мониторинга трафика в реальном времени, не требующий сложных прав доступа.</span></div>
+</li>
+<li>Для чего используется утилита nslookup при диагностике сетевых проблем?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Для проверки и диагностики работы DNS-серверов и запроса конкретных DNS-записей.</span></div>
+</li>
+<li>Какую команду следует использовать для очистки кэша DNS в операционной системе Windows?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">`ipconfig /flushdns`</span></div>
+</li>
+<li>Что означает результат 'Request timed out' при выполнении команды ping?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Пакеты не доходят до цели или ответы блокируются межсетевым экраном (нет связи или тайм-аут).</span></div>
+</li>
+<li>Для чего предназначена утилита netstat при диагностике сетевого подключения?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Показывает активные сетевые подключения, прослушиваемые порты и статистику протоколов на компьютере.</span></div>
+</li>
+<li>Какой протокол и принцип работы использует утилита ping для проверки доступности узла?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Использует протокол ICMP, отправляя эхо-запрос (Echo Request) и ожидая эхо-ответ (Echo Reply).</span></div>
+</li>
+<li>Какую информацию показывает утилита ipconfig с параметром /all в операционной системе Windows?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Полную конфигурацию сети, включая физический MAC-адрес, IP-адрес, маску, шлюз, DNS-серверы и статус DHCP.</span></div>
+</li>
+<li>Что показывает вывод команды arp -a в командной строке операционной системы?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Содержимое ARP-таблицы (соответствие известных IP-адресов их MAC-адресам в локальной сети).</span></div>
+</li>
+<li>Какова рекомендуемая методика поиска неисправностей в компьютерной сети (метод «снизу вверх»)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Начинать с проверки физического уровня (кабели, индикаторы), затем канальный, сетевой и так далее до прикладного.</span></div>
+</li>
+<li>Что такое ARP-таблица и какую информацию она содержит?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Таблица в ОС, хранящая соответствия между IP-адресами и MAC-адресами устройств в локальной сети.</span></div>
+</li>
+<li>Что делать, если команда ping показывает 100% потерю пакетов?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Проверить физическое подключение, настройки IP/маски, доступность шлюза и правила межсетевого экрана.</span></div>
+</li>
+</ol>
+
+<h2 id="t7">7. Беспроводные сети (Wi-Fi, Bluetooth)</h2>
+<ol class="questions" start="91">
+<li>В чём заключается главное преимущество диапазона 5 ГГц в сетях Wi-Fi перед диапазоном 2.4 ГГц?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Меньше помех от бытовых устройств и больше свободных каналов, что обеспечивает более высокую скорость (но меньше радиус действия).</span></div>
+</li>
+<li>Что такое SSID в контексте беспроводных сетей Wi-Fi?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Service Set Identifier — имя беспроводной сети, которое видят пользователи при подключении.</span></div>
+</li>
+<li>Какой режим работы Wi-Fi предполагает прямое соединение устройств без точки доступа?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Ad-Hoc</span></div>
+</li>
+<li>Что такое технология MIMO в современных стандартах Wi-Fi?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Использование нескольких антенн для одновременной передачи и приёма данных, что увеличивает скорость и надёжность.</span></div>
+</li>
+<li>Для каких задач оптимально подходит технология Zigbee в умном доме?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Создание энергоэффективных ячеистых (mesh) сетей для датчиков и маломощных устройств с низкой скоростью передачи данных.</span></div>
+</li>
+<li>Что такое атака Bluejacking на устройства Bluetooth?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Отправка нежелательных сообщений на Bluetooth-устройства (без взлома, только спам).</span></div>
+</li>
+<li>Какой стандарт Wi-Fi впервые ввёл поддержку диапазона 6 ГГц?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Wi-Fi 6E (802.11ax).</span></div>
+</li>
+<li>Что такое бесшовный роуминг в корпоративных беспроводных сетях?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Технология, позволяющая клиенту переключаться между точками доступа без разрыва соединения и потери пакетов.</span></div>
+</li>
+<li>Для чего используется технология LoRaWAN в интернете вещей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Передача данных на очень большие расстояния при крайне низком энергопотреблении (для IoT, умные города).</span></div>
+</li>
+<li>Что такое атака Bluesnarfing на устройства Bluetooth?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Несанкционированный доступ и кража данных (контакты, сообщения) с Bluetooth-устройства.</span></div>
+</li>
+<li>Какой метод доступа к среде передачи данных используется в классической технологии Ethernet?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">CSMA/CD (множественный доступ с контролем несущей и обнаружением коллизий).</span></div>
+</li>
+<li>Почему технология Token Ring проиграла конкурентную борьбу технологии Ethernet?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Из-за более высокой стоимости оборудования, сложности и меньшей масштабируемости по сравнению с дешевеющим Ethernet.</span></div>
+</li>
+<li>Какова главная особенность технологии FDDI (Fiber Distributed Data Interface)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Использование оптоволоконного двойного кольца для высокой скорости и отказоустойчивости (при обрыве одного кольца второе продолжает работать).</span></div>
+</li>
+<li>Что такое CSMA/CD и как этот метод предотвращает коллизии в сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Устройство слушает среду; если свободно, передаёт; если происходит коллизия, останавливается, ждёт случайное время и повторяет попытку.</span></div>
+</li>
+<li>Что такое преамбула (preamble) в кадре Ethernet?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Последовательность бит в начале кадра для синхронизации тактовой частоты приёмника и передатчика.</span></div>
+</li>
+</ol>
+
+<h2 id="t8">8. Глобальные сети (WAN) и маршрутизация</h2>
+<ol class="questions" start="106">
+<li>В чём заключается ключевое отличие глобальной сети (WAN) от локальной сети (LAN)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">WAN охватывает большие географические расстояния и использует каналы провайдеров, а LAN ограничена зданием или кампусом.</span></div>
+</li>
+<li>Какую основную задачу решает технология MPLS в глобальных сетях операторов связи?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Высокоскоростная пересылка пакетов с использованием меток вместо полного анализа IP-заголовков, что ускоряет маршрутизацию.</span></div>
+</li>
+<li>Что такое коммутация пакетов, используемая в современных глобальных компьютерных сетях?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Данные разбиваются на пакеты, которые независимо маршрутизируются по сети и собираются в месте назначения (эффективнее использует каналы).</span></div>
+</li>
+<li>Для чего предназначены точки обмена интернет-трафиком (IX, Internet Exchange)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Инфраструктура, где разные интернет-провайдеры напрямую соединяют свои сети для обмена трафиком без посредников.</span></div>
+</li>
+<li>Что такое автономная система (AS) в контексте глобальной маршрутизации в интернете?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Сеть или группа сетей под единым техническим управлением, имеющая единую политику маршрутизации (имеет свой номер ASN).</span></div>
+</li>
+<li>Какую роль играет протокол BGP в функционировании глобальной сети Интернет?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Протокол внешней маршрутизации, который обменивается информацией о доступности сетей между различными автономными системами.</span></div>
+</li>
+<li>Что такое VPN (Virtual Private Network) в архитектуре современных компьютерных сетей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Виртуальная частная сеть, создающая зашифрованный туннель через публичную сеть (Интернет) для безопасного удалённого доступа или соединения офисов.</span></div>
+</li>
+<li>В чём заключается главное преимущество коммутации пакетов перед коммутацией каналов?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Более эффективное использование пропускной способности канала (не резервируется постоянно под одно соединение).</span></div>
+</li>
+<li>Что такое магистраль в инфраструктуре глобальных компьютерных сетей связи?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Высокоскоростной канал связи, соединяющий крупные узлы сети или провайдеров (часто на основе оптоволокна и DWDM).</span></div>
+</li>
+<li>Как расшифровывается аббревиатура MPLS, используемая в технологиях глобальных сетей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Multi-Protocol Label Switching (мультипротокольная коммутация по меткам).</span></div>
+</li>
+<li>Что такое коммутация каналов и почему она уступила место коммутации пакетов?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Выделение физического канала на всё время сеанса связи (как в старых телефонах); уступила из-за неэффективного использования ресурсов.</span></div>
+</li>
+<li>Какие виды VPN-туннелей существуют (site-to-site, remote access)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Site-to-site (сеть-сеть, для соединения офисов) и remote access (удалённый доступ для отдельных пользователей).</span></div>
+</li>
+<li>Что такое IGP (Interior Gateway Protocol) и EGP (Exterior Gateway Protocol)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">IGP (например, OSPF) работает внутри автономной системы, EGP (например, BGP) — между автономными системами.</span></div>
+</li>
+<li>Какую роль играет протокол OSPF в маршрутизации внутри автономной системы?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Протокол внутренней динамической маршрутизации, который строит карту сети и выбирает кратчайший путь на основе метрики (стоимости канала).</span></div>
+</li>
+<li>Какой протокол чаще всего используется для организации защищённого удалённого рабочего стола?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">RDP (Remote Desktop Protocol), желательно поверх VPN или SSH-туннеля.</span></div>
+</li>
+</ol>
+
+<h2 id="t9">9. Сетевая безопасность</h2>
+<ol class="questions" start="121">
+<li>Что такое атака типа «Человек посередине» (Man-in-the-Middle, MITM) в компьютерных сетях?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Злоумышленник тайно перехватывает и, возможно, изменяет связь между двумя сторонами, которые считают, что общаются напрямую.</span></div>
+</li>
+<li>Что такое двухфакторная аутентификация (2FA) при удалённом доступе?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Метод подтверждения личности, требующий двух разных факторов (например, пароль + код из SMS или приложения).</span></div>
+</li>
+<li>Что представляет собой атака типа DDoS (Distributed Denial of Service)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Распределённая атака типа «отказ в обслуживании», когда множество устройств одновременно заваливают сервер запросами, делая его недоступным.</span></div>
+</li>
+<li>Какова первичная функция межсетевого экрана (Firewall) в корпоративной сетевой инфраструктуре?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Фильтрация входящего и исходящего сетевого трафика на основе заданных правил безопасности (ACL).</span></div>
+</li>
+<li>Что такое DMZ (демилитаризованная зона) в сетевой безопасности?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Изолированный сегмент сети, где размещаются публичные серверы (веб, почта), доступные из Интернета, но защищённые от внутренней сети.</span></div>
+</li>
+<li>Чем симметричное шифрование отличается от асимметричного?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Симметричное использует один ключ для шифрования и расшифровки, асимметричное — пару ключей (открытый для шифрования, закрытый для расшифровки).</span></div>
+</li>
+<li>Что такое фишинг и как от него защититься?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Вид мошенничества для выманивания конфиденциальных данных; защита: не переходить по подозрительным ссылкам и проверять адрес отправителя.</span></div>
+</li>
+<li>Что такое SSL/TLS и для чего эти протоколы применяются?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Криптографические протоколы, обеспечивающие шифрование и аутентификацию при передаче данных (основа HTTPS).</span></div>
+</li>
+<li>Что такое цифровые сертификаты и центры сертификации (CA)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Сертификат подтверждает подлинность открытого ключа, а центр сертификации (CA) — доверенная организация, выдающая эти сертификаты.</span></div>
+</li>
+<li>Как межсетевой экран (Firewall) фильтрует сетевой трафик?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Анализирует заголовки пакетов (IP, порты, протоколы) и сравнивает их со списком разрешённых или запрещённых правил.</span></div>
+</li>
+<li>Что такое протокол WPA3 в контексте безопасности беспроводных сетей?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Новейший стандарт безопасности Wi-Fi, улучшающий защиту от подбора паролей и обеспечивающий шифрование даже в открытых сетях.</span></div>
+</li>
+<li>Почему протокол Telnet считается устаревшим и небезопасным по сравнению с SSH?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Telnet передаёт все данные, включая логины и пароли, в открытом (незашифрованном) виде.</span></div>
+</li>
+<li>Какие угрозы безопасности существуют при работе через публичные Wi-Fi сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Перехват трафика (MITM), фальшивые точки доступа (Evil Twin), кража сессий.</span></div>
+</li>
+<li>Что такое политики паролей и почему они важны для безопасности сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Правила, требующие сложности, длины и регулярной смены паролей для защиты от подбора.</span></div>
+</li>
+<li>Что такое атака типа «отказ в обслуживании» (DoS)?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Атака, цель которой — исчерпать ресурсы системы (процессор, память, канал), чтобы сделать её недоступной для легитимных пользователей.</span></div>
+</li>
+</ol>
+
+<h2 id="t10">10. Документирование сети</h2>
+<ol class="questions" start="136">
+<li>Какой бесплатный инструмент рекомендуется для построения сетевых схем в учебных и профессиональных целях?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">draw.io (или LibreOffice Draw).</span></div>
+</li>
+<li>Какую основную информацию отображает физическая схема компьютерной сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Реальное расположение устройств, кабелей, розеток и портов.</span></div>
+</li>
+<li>Что такое легенда на сетевой схеме и для чего она необходима?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Таблица условных обозначений, объясняющая, какие значки и цвета используются для элементов сети.</span></div>
+</li>
+<li>Какую основную информацию отображает логическая схема компьютерной сети в отличие от физической?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Логические связи, IP-адреса, подсети, VLAN и маршрутизацию, без привязки к физическому расположению.</span></div>
+</li>
+<li>Почему важно поддерживать сетевую документацию и схемы в актуальном состоянии?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Это ускоряет поиск и устранение неисправностей, планирование модернизации и ввод новых сотрудников.</span></div>
+</li>
+<li>Чем физическая схема сети отличается от логической?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Физическая показывает «как проложены провода», логическая — «как ходят данные».</span></div>
+</li>
+<li>Что такое схема топологии сети и какие основные виды топологий существуют?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Отображает способ соединения устройств: звезда, кольцо, шина, ячеистая (mesh).</span></div>
+</li>
+<li>Что такое схема потоков данных и для чего она применяется?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Показывает направление и объём трафика между узлами, помогая выявить «узкие места» в производительности.</span></div>
+</li>
+<li>Какие правила построения сетевых схем необходимо соблюдать?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Использование стандартных значков, чёткая легенда, читаемость, разделение на уровни (физический/логический).</span></div>
+</li>
+<li>Какие типичные ошибки встречаются при построении сетевых схем?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Устаревшие данные, отсутствие легенды, беспорядочное наложение линий, смешивание физического и логического уровней.</span></div>
+</li>
+<li>Что такое документация сети и какие документы в неё входят?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Совокупность схем, таблиц IP-адресов, VLAN, паролей, инструкций и журнала изменений.</span></div>
+</li>
+<li>Зачем нужна таблица IP-адресов в документации сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Фиксирует, какой IP-адрес закреплён за каким устройством или пользователем, чтобы избежать конфликтов.</span></div>
+</li>
+<li>Зачем нужна таблица VLAN в документации сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Описывает номера VLAN, их имена, назначенные порты и подсети.</span></div>
+</li>
+<li>Зачем нужна таблица портов коммутатора в документации?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Указывает, к какому порту какое устройство подключено и какая конфигурация (VLAN, PoE) применена.</span></div>
+</li>
+<li>Что такое журнал изменений (change log) в документации сети?
+<div class="answer-block"><span class="answer-label">Ответ:</span> <span class="answer-text">Документ, в котором фиксируются все изменения в сети (дата, кто сделал, что изменил) для отслеживания истории и отката при сбоях.</span></div>
+</li>
+</ol>
+
+<div class="intro-box">
+<p><strong>⚠️ Внимание:</strong> здесь представлены первые 150 вопросов с ответами. Чтобы продолжить самопроверку, перейдите на второй блок вопросов: <a href="seti-questions-2.html">здесь</a></p>
+</div>
+
+<footer>
+<p>© 2026 <a href="https://gadget59.ru">gadget59.ru</a>. Все права защищены.</p>
+<p>Любое копирование, цитирование или использование материалов сайта без указания активной ссылки на <a href="https://gadget59.ru">gadget59.ru</a> запрещено и преследуется по закону.</p>
+<p>Материалы предназначены для образовательных целей для студентов СПО (15+).</p>
+</footer>
+</body>
+</html>
